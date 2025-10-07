@@ -8,10 +8,12 @@ import { FlexWrapper } from '../../../components/FlexWrapper';
 export const Slogan: React.FC = () => {
     return (
         <StyledSlogan>
-            <Container>
+            <Container id='contacts'>
                 <FlexWrapper direction='column' align='center'>
-                    <StyledSectionTitle>I Am Available For Freelance</StyledSectionTitle>
-                    <Button>Hire me</Button>
+                    {/* <StyledSectionTitle>I Am Available For Freelance</StyledSectionTitle>
+                    <Button>Hire me</Button> */}
+                    <StyledSectionTitle>Я готова к Freelance</StyledSectionTitle>
+                    <Button as="a" href="mailto:anna.7nova@yandex.by">Написать</Button>
                 </FlexWrapper>
             </Container>
         </StyledSlogan>

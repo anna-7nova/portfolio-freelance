@@ -52,9 +52,9 @@ object-fit: cover;
 const SmallText = styled.span`
 font-size: 14px;
 `
-
+//Josefin Sans
 const BigText = styled.h2`
-${font({fontFamily:'"Josefin Sans", sans-serif', fontWeight: 700, Fmax: 50, Fmin: 36,})}
+${font({ fontWeight: 700, Fmax: 50, Fmin: 36,})}
 letter-spacing: 0.1em;
 margin: 10px 0;
 
@@ -85,11 +85,16 @@ const MainText = styled.h1`
 ${font({Fmax: 27, Fmin: 20})}
 `
 
+const NotMainText = styled.h3`
+${font({Fmax: 24, Fmin: 18})}
+`
+
 export const S = {
     StyledMain,
     PhotoWrapper,
     Photo,
     SmallText,
     BigText,
-    MainText
+    MainText,
+    NotMainText
 }

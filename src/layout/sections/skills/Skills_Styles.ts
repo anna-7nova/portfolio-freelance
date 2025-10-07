@@ -40,6 +40,7 @@ text-transform: uppercase;
 `
 
 const SkillText = styled.p`
+font-family: cursive;
 text-align: center;
 `
 

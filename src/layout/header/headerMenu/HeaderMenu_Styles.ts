@@ -4,9 +4,9 @@ import { theme } from '../../../styles/Theme';
 // Menu
 
 const Link = styled.a`
-font-family: "Josefin Sans", sans-serif;
+font-family: cursive;
 font-weight: 400;
-font-size: 30px;
+font-size: 20px;
 text-align: center;
 color: transparent;
 `

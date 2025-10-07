@@ -7,7 +7,7 @@ position: relative;
 text-align: center;
 margin-bottom: 90px;
 
-${font({fontFamily: '"Josefin Sans", sans-serif', fontWeight: 600, Fmax: 36, Fmin: 30,})}
+${font({ fontWeight: 600, Fmax: 36, Fmin: 30,})}
 letter-spacing: 0.14em;
 
 &::before {

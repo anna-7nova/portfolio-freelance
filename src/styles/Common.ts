@@ -10,7 +10,7 @@ type FontPropsType = {
 }
 
 export const font = ({fontFamily, fontWeight, color, lineHeight, Fmax, Fmin}: FontPropsType) => `
-font-family: ${fontFamily || 'Poppins'};
+font-family: ${fontFamily || "cursive" || 'Poppins' };
 font-weight: ${fontWeight || 400};
 color: ${color || theme.colors.font};
 line-height: ${lineHeight || 1.2};

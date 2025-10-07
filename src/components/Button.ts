@@ -11,6 +11,7 @@ font-weight: 400;
 font-size: 14px;
 letter-spacing: 0.07em;
 text-transform: uppercase;
+text-align: center;
 
 &::before {
 position: absolute;
